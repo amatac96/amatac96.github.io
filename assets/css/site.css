@@ -134,6 +134,16 @@ b { color: #fff; font-weight: 700; }
 .project-title { display: flex; align-items: center; gap: 12px; }
 .project-title img { width: 40px; height: 40px; flex: 0 0 40px; border-radius: 10px; }
 @media (max-width: 560px) { .project-title img { width: 34px; height: 34px; flex-basis: 34px; } }
+/* Pixie Code and AzulDB: big centered icon with the name below */
+.project.pixie .project-title, .project.azul .project-title {
+  flex-direction: column; justify-content: center; text-align: center; gap: 10px; margin: 4px 0 14px;
+}
+.project.pixie .project-title img, .project.azul .project-title img {
+  width: 96px; height: 96px; flex: 0 0 auto; border-radius: 22px;
+}
+@media (max-width: 560px) {
+  .project.pixie .project-title img, .project.azul .project-title img { width: 72px; height: 72px; border-radius: 16px; }
+}
 /* BetoOS: big green banner on computers, small icon on phones */
 .betoos-banner { display: block; width: min(340px, 80%); height: auto; margin: 6px 0 16px; }
 .project.betoos .betoos-icon { display: none; }
