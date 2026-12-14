@@ -134,6 +134,13 @@ b { color: #fff; font-weight: 700; }
 .project-title { display: flex; align-items: center; gap: 12px; }
 .project-title img { width: 40px; height: 40px; flex: 0 0 40px; border-radius: 10px; }
 @media (max-width: 560px) { .project-title img { width: 34px; height: 34px; flex-basis: 34px; } }
+/* BetoOS: big green banner on computers, small icon on phones */
+.betoos-banner { display: block; width: min(340px, 80%); height: auto; margin: 6px 0 16px; }
+.project.betoos .betoos-icon { display: none; }
+@media (max-width: 560px) {
+  .betoos-banner { display: none; }
+  .project.betoos .betoos-icon { display: block; }
+}
 .file-bar {
   display: flex; justify-content: space-between; gap: 10px; padding: 10px 18px;
   background: var(--panel-2); border-bottom: 1px solid var(--line); font-size: .85rem; font-weight: 700;
