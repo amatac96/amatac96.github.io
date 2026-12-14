@@ -131,7 +131,7 @@ b { color: #fff; font-weight: 700; }
 .project.betoos:hover { border-color: var(--green); }
 .project.betoos .list li::before { color: var(--green); }
 .betoos .status { color: var(--green); }
-.betoos-ascii { color: var(--green); font-size: clamp(5px, 1.1vw, 11px); line-height: 1.15; margin: 4px 0 14px; overflow-x: auto; }
+.betoos-banner { display: block; width: min(340px, 80%); height: auto; margin: 6px 0 16px; }
 .file-bar {
   display: flex; justify-content: space-between; gap: 10px; padding: 10px 18px;
   background: var(--panel-2); border-bottom: 1px solid var(--line); font-size: .85rem; font-weight: 700;
